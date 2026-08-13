@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guezou | Hostel</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+
+<body>
+    <header class="nav-bar">
+        <div class="logo-container">
+            <img src="img/g.jpg" alt="Guezou Hostel Logo" class="icon">
+            <span class="logo">Guezou Hostel</span>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="admin.php">Admin</a></li>
+                <li><a href="admin2.php">Assistant Directors</a></li>
+                <li><a href="#">Students</a></li>
+                <li><a href="#">Mess</a></li>
+                <li><a href="#">About us</a></li>
+            </ul>
+        </nav>
+        <a href="#" class="contact">Contact Us</a>
+        <div class="menu-toggle">&#9776;</div>
+    </header>
+ 
+    <footer>
+        All rights &copy; reserved &#129293;
+    </footer>
+
+    <script>
+        // Responsive Navbar Toggle
+        const menuToggle = document.querySelector(".menu-toggle");
+        const navLinks = document.querySelector(".nav-links");
+
+        menuToggle.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+        });
+    </script>
+</body>
+</html>
